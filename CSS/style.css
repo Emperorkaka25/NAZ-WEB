@@ -1,0 +1,64 @@
+/* reset*/
+*{
+margin: 0; 
+padding: 0;
+}
+.main-container{
+    display:grid;
+    grid-template-columns: repeat(1fr, 12);
+    grid-template-rows: repeat(1fr,6);
+    grid-template-areas: 
+    "h h h h h h h h h h h h"
+    "s s m m m m m m m m m m"
+    "s s m m m m m m m m m m"
+    "s s m m m m m m m m m m"
+    "s s m m m m m m m m m m"
+    "s s f f f f f f f f f f"
+    ;
+
+}
+.header{
+    grid-area: h;
+    background-color: #4CAF50;
+}
+.main{
+    grid-area: m;
+    background-color: rgb(75, 185, 249);
+}
+.sidebar{
+    grid-area:s;
+}
+.footer{
+    grid-area: f;
+    background-color: #80f091;
+}
+.logo{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.imglogo{
+    height: 200px;
+    border-radius: 50%;
+    
+}
+.nav-links{
+    margin: 0px;
+    padding: 0px;
+    list-style: none;
+    background-color: #333;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.nav-links li a{
+    display: block;
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+
+}
+.nav-links li a:hover{
+    background-color: darkslateblue;
+    color: lawngreen;
+}

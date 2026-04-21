@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery| Nazarene Children Home</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f9;
+        }
+
+        header {
+            background-color: #2e8b57;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #1f5f3f;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        h2 {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); /* 3 images per row */
+            gap: 15px;
+            padding: 30px;
+        }
+
+        .gallery img {
+            width: 100px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        footer {
+            background-color: #2e8b57;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1> Our Gallery</h1>
+        <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="programs.html">Programs</a>
+        <a href="get-involved.html">Get Involved</a>
+        <a href="contact.html">Contact us</a>
+        <a href="gallery.html">Our Gallery</a>
+        <a href="volunteeer.html">Volunteer to us</a>
+        <a href="donate.html">Donate to us</a>
+    </nav>
+    </header>
+    <tr>
+        <td>
+            <img src="images/reading child.jpg"
+                 alt="Children studying"
+                 width="600">
+        </td>
+
+        <td>
+            <img src="images/playing child.jpg"
+                 alt="Children playing football"
+                 width="600">
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+            <img src="images/h.c.jpg"
+                 alt="Children receiving some medical care"
+                 width="600">
+        </td>
+
+        <td>
+            <img src="images/bible study.jpg"
+                 alt="Children guided Spiritually"
+                 width="600">
+        </td>
+    </tr>
+</table>
+</body>
+</html>
